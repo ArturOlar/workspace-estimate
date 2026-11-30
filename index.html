@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get an Estimate for Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="header__title">Get an Estimate for Workspace</h1>
+    </header>
+
+    <main class="main">
+      <!-- Step 1: Contact details -->
+      <section class="step" id="step-1">
+        <div class="intro">
+          <h2 class="intro__title">Post Your Requirements</h2>
+          <p class="intro__text">Please fill the form below to receive a quote for workspace.<br>Please add all the details required.</p>
+        </div>
+
+        <form class="card" id="form-contact" novalidate>
+          <h3 class="card__title">Contact details</h3>
+          <p class="card__subtitle">Please fill your information so we can get in touch with you</p>
+
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(123) 456 - 7890" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your Mail ID" required>
+          </div>
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+
+          <div class="actions actions--center">
+            <button type="submit" class="btn btn--primary">Next</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Step 2: Your Requirements -->
+      <section class="step" id="step-2" hidden>
+        <form class="card" id="form-requirements">
+          <h3 class="card__title">Your Requirements</h3>
+
+          <div class="field">
+            <label for="space-type">Space Type</label>
+            <select id="space-type" name="space_type" required>
+              <option value="" disabled selected>Event Space</option>
+              <option>Event Space</option>
+              <option>Private Office</option>
+              <option>Meeting Room</option>
+              <option>Coworking Desk</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="people">Number of People</label>
+            <input type="number" id="people" name="people" min="1" placeholder="01" required>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="check-in">Check In</label>
+              <input type="date" id="check-in" name="check_in" required>
+            </div>
+            <div class="field">
+              <label for="check-out">Check Out</label>
+              <input type="date" id="check-out" name="check_out" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="location">Location</label>
+            <select id="location" name="location" required>
+              <option value="" disabled selected>City/Area</option>
+              <option>City Center</option>
+              <option>Business District</option>
+              <option>Suburbs</option>
+              <option>Waterfront</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="preferences">Any specific preferences</label>
+            <select id="preferences" name="preferences">
+              <option value="no" selected>No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </div>
+
+          <div class="field" id="preferences-details" hidden>
+            <label for="details" class="visually-hidden">Preferences details</label>
+            <textarea id="details" name="details" rows="3" placeholder="Please mention here"></textarea>
+          </div>
+        </form>
+
+        <div class="actions actions--between">
+          <button type="button" class="btn btn--outline" id="back">Back</button>
+          <button type="submit" form="form-requirements" class="btn btn--primary">Submit</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
